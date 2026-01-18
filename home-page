@@ -1,0 +1,61 @@
+
+export const siteConfig = {
+  brand: {
+    name: "Tuyen Kim",
+    suffix: "Aromatherapy",
+    logoText: "Tuyen Kim Aromatherapy"
+  },
+  hero: {
+    badge: "Chuyên gia liệu pháp mùi hương",
+    title: "Nuôi dưỡng tâm hồn bằng",
+    titleAccent: "Tinh túy thiên nhiên",
+    description: "Tôi là Tuyền Kim. Tôi đồng hành cùng bạn trên hành trình phục hồi sức khỏe tự nhiên, giúp bạn cân bằng thân-tâm thông qua những giọt tinh túy từ cỏ cây.",
+    primaryCta: "Đặt lịch tư vấn ngay",
+    secondaryCta: "Khám phá dịch vụ",
+    stats: "Đã hỗ trợ hơn 500+ khách hàng",
+    subStats: "Tin tưởng vào sự an toàn và hiệu quả",
+    image: "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?q=80&w=1000&auto=format&fit=crop"
+  },
+  about: {
+    badge: "Câu chuyện của tôi",
+    title: "Về Tuyền Kim",
+    quote: "Dẫn dắt bởi thiên nhiên, tiếp sức bởi khoa học.",
+    p1: "Với hơn 8 năm kinh nghiệm trong lĩnh vực sức khỏe toàn diện, tôi đã dành tâm huyết để nghiên cứu cách các hợp chất tự nhiên của thực vật có thể phục hồi sự cân bằng trong cuộc sống hiện đại đầy áp lực.",
+    p2: "Cách tiếp cận của tôi không chỉ dừng lại ở những mùi hương dễ chịu. Đó là liệu pháp mùi hương lâm sàng—sử dụng tinh dầu tinh khiết để tác động đến các khía cạnh sinh lý và tâm lý.",
+    p3: "Tôi tin rằng mỗi người đều có những nhu cầu sinh học riêng biệt. Thay vì đưa ra giải pháp rập khuôn, tôi làm việc chặt chẽ cùng bạn để tìm ra sự hỗ trợ mùi hương chính xác nhất.",
+    stat1: { value: "500+", label: "Cuộc đời thay đổi" },
+    stat2: { value: "120+", label: "Workshop tổ chức" },
+    signature: "Tuyền Kim",
+    image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=1000&auto=format&fit=crop",
+    fallbackImage: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=1000&auto=format&fit=crop"
+  },
+  services: {
+    title: "Hành trình đồng hành cùng bạn",
+    description: "Các dịch vụ liệu pháp mùi hương được thiết kế riêng biệt nhằm mang lại sự cân bằng cho cuộc sống.",
+    items: [
+      {
+        title: "Tư vấn cá nhân 1-1",
+        description: "Tìm hiểu sâu về tình trạng sức khỏe thể chất và cảm xúc. Xây dựng lộ trình tinh dầu riêng biệt.",
+        price: "Từ 1.200.000 VNĐ",
+        link: "#contact"
+      },
+      {
+        title: "Workshop Nhóm",
+        description: "Trải nghiệm thực tế về quản lý căng thẳng và tự tay làm sản phẩm thiên nhiên.",
+        price: "Từ 450.000 VNĐ",
+        link: "#contact"
+      },
+      {
+        title: "Khóa học Masterclass",
+        description: "Đào tạo toàn diện cho những ai muốn làm chủ kiến thức hóa học và ứng dụng tinh dầu trong đời sống.",
+        price: "Liên hệ báo giá",
+        link: "#contact"
+      }
+    ]
+  },
+  contact: {
+    email: "hello@tuyenkimaroma.com",
+    communityLink: "https://www.facebook.com/groups/2776239929209526",
+    communityName: "Cộng đồng Tinh dầu Toàn diện"
+  }
+};
